@@ -11,6 +11,7 @@ public:
         for(int i=0;i<n;i++){
             int j=mp[operations[i][0]];
             nums[j]=operations[i][1];
+            mp.erase(operations[i][0]);
             mp[operations[i][1]]=j;
         }
         
